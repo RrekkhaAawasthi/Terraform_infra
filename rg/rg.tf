@@ -9,3 +9,9 @@ resource "azurerm_resource_group" "rg02" {
     location = "west us"
   
 }
+
+resource "azurerm_resource_group" "rg03" {
+    name ="git-rg03"
+    location = "west us"
+  
+}
