@@ -1,1 +1,1 @@
-ls
+this is my first git bash terminal and we will use it if i am wrong please do me suggestions and guidance as well 
